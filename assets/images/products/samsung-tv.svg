@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+<defs>
+<linearGradient id="bg1" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#1a1a2e"/>
+<stop offset="100%" stop-color="#16213e"/>
+</linearGradient>
+<linearGradient id="screen1" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#0f3460"/>
+<stop offset="100%" stop-color="#533483"/>
+</linearGradient>
+</defs>
+<rect width="400" height="300" fill="url(#bg1)"/>
+<rect x="40" y="50" width="320" height="180" rx="8" fill="url(#screen1)" stroke="#0071CE" stroke-width="2"/>
+<rect x="50" y="60" width="300" height="160" rx="4" fill="#000" opacity="0.3"/>
+<rect x="120" y="250" width="160" height="6" rx="3" fill="#0071CE"/>
+<circle cx="200" cy="140" r="30" fill="none" stroke="#0071CE" stroke-width="2" opacity="0.5"/>
+<text x="200" y="145" text-anchor="middle" fill="#0071CE" font-family="Arial" font-size="12">4K UHD</text>
+<text x="200" y="285" text-anchor="middle" fill="#fff" font-family="Arial" font-size="14" font-weight="bold">Samsung Smart TV 55"</text>
+</svg>

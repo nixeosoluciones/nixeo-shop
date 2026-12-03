@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+<defs>
+<linearGradient id="bg4" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#e8e8e8"/>
+<stop offset="100%" stop-color="#d0d0d0"/>
+</linearGradient>
+<linearGradient id="fridge4" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#ffffff"/>
+<stop offset="100%" stop-color="#c0c0c0"/>
+</linearGradient>
+</defs>
+<rect width="400" height="300" fill="url(#bg4)"/>
+<rect x="100" y="40" width="200" height="220" rx="8" fill="url(#fridge4)" stroke="#bbb" stroke-width="2"/>
+<rect x="110" y="50" width="180" height="100" rx="4" fill="#e0e0e0" opacity="0.5"/>
+<rect x="110" y="160" width="180" height="100" rx="4" fill="#e0e0e0" opacity="0.5"/>
+<rect x="120" y="60" width="60" height="80" rx="3" fill="#f0f0f0"/>
+<rect x="120" y="170" width="60" height="80" rx="3" fill="#f0f0f0"/>
+<rect x="200" y="60" width="60" height="80" rx="3" fill="#f0f0f0"/>
+<rect x="200" y="170" width="60" height="80" rx="3" fill="#f0f0f0"/>
+<circle cx="250" cy="100" r="8" fill="#0071CE"/>
+<text x="200" y="285" text-anchor="middle" fill="#333" font-family="Arial" font-size="14" font-weight="bold">Refrigerador LG 500L</text>
+</svg>

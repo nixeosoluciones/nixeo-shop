@@ -1,0 +1,318 @@
+/* ============================================================
+   NIXEO SHOP - Estilos responsivos
+   ============================================================ */
+
+/* Tablets grandes */
+@media (max-width: 1200px) {
+  .products-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .categories-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+  }
+}
+
+/* Tablets */
+@media (max-width: 1024px) {
+  .products-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+
+  .categories-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .carousel-slide {
+    height: 320px;
+  }
+
+  .carousel-text h2 {
+    font-size: 32px;
+  }
+
+  .carousel-content {
+    padding: 32px 48px;
+  }
+
+  .quick-view-content {
+    flex-direction: column;
+  }
+
+  .quick-view-image {
+    min-height: 240px;
+  }
+}
+
+/* Móviles */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  /* Top bar oculta */
+  .top-bar {
+    display: none;
+  }
+
+  /* Header */
+  .main-header {
+    padding: 10px 0;
+  }
+
+  .header-inner {
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .logo {
+    font-size: 18px;
+  }
+
+  .logo-icon {
+    width: 34px;
+    height: 34px;
+  }
+
+  .logo-shop {
+    font-size: 15px;
+  }
+
+  .search-wrapper {
+    order: 3;
+    width: 100%;
+    max-width: none;
+    margin-top: 6px;
+  }
+
+  .search-category {
+    display: none;
+  }
+
+  .search-input {
+    border-radius: 24px 0 0 24px;
+    height: 42px;
+  }
+
+  .search-btn {
+    border-radius: 0 24px 24px 0;
+    padding: 0 18px;
+  }
+
+  .cart-label {
+    display: none;
+  }
+
+  .icon-btn .icon {
+    font-size: 22px;
+  }
+
+  /* Navegación */
+  .nav-scroller {
+    padding: 8px 0;
+  }
+
+  .nav-item {
+    padding: 7px 13px;
+    font-size: 12.5px;
+  }
+
+  /* Carrusel */
+  .hero-carousel {
+    padding: 12px 0 4px;
+  }
+
+  .carousel-slide {
+    height: 240px;
+  }
+
+  .carousel-content {
+    padding: 20px 28px;
+  }
+
+  .carousel-text h2 {
+    font-size: 22px;
+    margin-bottom: 6px;
+  }
+
+  .carousel-subtitle {
+    font-size: 15px;
+    margin-bottom: 8px;
+  }
+
+  .carousel-text p {
+    font-size: 13px;
+    margin-bottom: 14px;
+  }
+
+  .carousel-btn {
+    padding: 10px 20px;
+    font-size: 13px;
+  }
+
+  .carousel-arrow {
+    width: 36px;
+    height: 36px;
+  }
+
+  .carousel-arrow.prev {
+    left: 10px;
+  }
+
+  .carousel-arrow.next {
+    right: 10px;
+  }
+
+  /* Secciones */
+  .section {
+    padding: 24px 0;
+  }
+
+  .section-title {
+    font-size: 19px;
+  }
+
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .categories-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+
+  .category-image {
+    height: 80px;
+  }
+
+  .category-name {
+    font-size: 13px;
+  }
+
+  /* Tarjetas de producto */
+  .product-card {
+    padding: 12px;
+    border-radius: 12px;
+  }
+
+  .product-image {
+    height: 140px;
+  }
+
+  .product-name {
+    font-size: 13.5px;
+    min-height: 36px;
+  }
+
+  .current-price {
+    font-size: 17px;
+  }
+
+  .add-to-cart-btn {
+    padding: 9px 14px;
+    font-size: 13px;
+  }
+
+  /* Promos */
+  .promo-banners {
+    grid-template-columns: 1fr;
+  }
+
+  /* Carrito */
+  .cart-panel {
+    width: 100%;
+  }
+
+  /* Modal */
+  .modal {
+    padding: 12px;
+    align-items: flex-start;
+  }
+
+  .modal-body {
+    padding: 20px;
+  }
+
+  .quick-view-info h3 {
+    font-size: 20px;
+  }
+
+  .quick-view-price .current-price {
+    font-size: 24px;
+  }
+
+  /* Footer */
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .footer {
+    padding: 32px 0 20px;
+    margin-top: 32px;
+  }
+
+  .toast-container {
+    top: auto;
+    bottom: 16px;
+    left: 16px;
+    right: 16px;
+  }
+
+  .toast {
+    min-width: auto;
+    max-width: none;
+  }
+}
+
+/* Móviles pequeños */
+@media (max-width: 480px) {
+  .products-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .categories-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .section-title {
+    font-size: 17px;
+  }
+
+  .carousel-slide {
+    height: 210px;
+  }
+
+  .carousel-text h2 {
+    font-size: 18px;
+  }
+
+  .carousel-subtitle {
+    font-size: 13px;
+  }
+
+  .product-image {
+    height: 120px;
+  }
+
+  .current-price {
+    font-size: 16px;
+  }
+
+  .deal-timer {
+    font-size: 13px;
+  }
+
+  .timer {
+    font-size: 13px;
+    padding: 5px 9px;
+  }
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+<defs>
+<linearGradient id="bg16" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#1a1a2e"/>
+<stop offset="100%" stop-color="#16213e"/>
+</linearGradient>
+<linearGradient id="console16" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#ff0000"/>
+<stop offset="100%" stop-color="#cc0000"/>
+</linearGradient>
+</defs>
+<rect width="400" height="300" fill="url(#bg16)"/>
+<rect x="80" y="80" width="240" height="140" rx="10" fill="url(#console16)" stroke="#fff" stroke-width="2"/>
+<rect x="90" y="90" width="220" height="120" rx="6" fill="#000" opacity="0.8"/>
+<rect x="100" y="100" width="200" height="100" rx="4" fill="#ff0000" opacity="0.3"/>
+<rect x="120" y="120" width="40" height="60" rx="5" fill="#fff"/>
+<rect x="180" y="120" width="40" height="60" rx="5" fill="#fff"/>
+<text x="200" y="285" text-anchor="middle" fill="#fff" font-family="Arial" font-size="14" font-weight="bold">Nintendo Switch</text>
+</svg>

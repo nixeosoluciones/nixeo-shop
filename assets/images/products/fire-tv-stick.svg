@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+<defs>
+<linearGradient id="bg17" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#1a1a1a"/>
+<stop offset="100%" stop-color="#2d2d2d"/>
+</linearGradient>
+</defs>
+<rect width="400" height="300" fill="url(#bg17)"/>
+<rect x="100" y="100" width="200" height="40" rx="8" fill="#000" stroke="#0071CE" stroke-width="2"/>
+<rect x="110" y="110" width="180" height="20" rx="4" fill="#333"/>
+<rect x="120" y="115" width="10" height="10" rx="2" fill="#0071CE"/>
+<rect x="140" y="115" width="10" height="10" rx="2" fill="#0071CE"/>
+<rect x="160" y="115" width="10" height="10" rx="2" fill="#0071CE"/>
+<rect x="180" y="115" width="10" height="10" rx="2" fill="#0071CE"/>
+<rect x="200" y="115" width="10" height="10" rx="2" fill="#0071CE"/>
+<rect x="220" y="115" width="10" height="10" rx="2" fill="#0071CE"/>
+<text x="200" y="285" text-anchor="middle" fill="#fff" font-family="Arial" font-size="14" font-weight="bold">Fire TV Stick 4K</text>
+</svg>

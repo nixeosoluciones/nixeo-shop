@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NIXEO SHOP - Tu tienda departamental online. Electrónica, supermercado, hogar, moda y más con envío a todo México.">
+  <meta name="theme-color" content="#0047AB">
+  <title>NIXEO SHOP | Tienda Departamental Online - Electrónica, Hogar, Supermercado y Más</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛒</text></svg>">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- ============================================================
+       HEADER - Barra Superior + Navegación Principal
+       ============================================================ -->
+  <header class="header" id="mainHeader">
+    <!-- Top Bar -->
+    <div class="top-bar">
+      <div class="container top-bar-inner">
+        <div class="top-bar-left">
+          <span class="location-selector" id="locationBtn">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span class="location-text">Ciudad de México</span>
+            <svg class="icon chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </span>
+          <span class="divider">|</span>
+          <span class="delivery-info">Envío gratis desde $499 MXN</span>
+        </div>
+        <div class="top-bar-right">
+          <a href="#" class="top-link" id="signInBtn">Iniciar sesión</a>
+          <span class="divider">|</span>
+          <a href="#" class="top-link">Mis pedidos</a>
+          <span class="divider">|</span>
+          <a href="#" class="top-link">Ayuda</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Header -->
+    <div class="main-header">
+      <div class="container header-inner">
+        <!-- Logo -->
+        <a href="#" class="logo" aria-label="NIXEO SHOP - Inicio">
+          <svg class="logo-icon" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="60" height="60" rx="12" fill="#0047AB"/>
+            <path d="M15 30 L25 40 L45 20" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="45" cy="20" r="4" fill="#FFD700"/>
+          </svg>
+          <span class="logo-text">NIXEO <span class="logo-shop">SHOP</span></span>
+        </a>
+
+        <!-- Search Bar -->
+        <div class="search-wrapper" role="search">
+          <div class="search-category" id="searchCategoryBtn">
+            <span class="category-text">Todos los departamentos</span>
+            <svg class="icon chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </div>
+          <div class="search-input-wrapper">
+            <input type="search" class="search-input" id="searchInput" placeholder="¿Qué buscas hoy? (ej. Smart TV, Laptop, Refrigerador...)" autocomplete="off" aria-label="Buscar productos">
+            <div class="search-suggestions" id="searchSuggestions" aria-live="polite"></div>
+          </div>
+          <button class="search-btn" id="searchBtn" aria-label="Buscar">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+          </button>
+        </div>
+
+        <!-- Actions -->
+        <div class="header-actions">
+          <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menú de categorías">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+          <button class="icon-btn" id="wishlistBtn" aria-label="Mi lista de favoritos">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            <span class="badge" id="wishlistCount" aria-live="polite">0</span>
+          </button>
+          <button class="icon-btn cart-btn" id="cartBtn" aria-label="Carrito de compras">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            <span class="badge" id="cartCount" aria-live="polite">0</span>
+            <span class="cart-label">Carrito</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Category Navigation Bar -->
+    <nav class="category-nav" id="categoryNav" role="navigation" aria-label="Categorías principales">
+      <div class="container">
+        <div class="nav-scroller" id="navScroller">
+          <button class="nav-item" data-category="all">🏠 Todos</button>
+          <button class="nav-item" data-category="abarrotes">🛒 Abarrotes</button>
+          <button class="nav-item" data-category="electronica">📱 Electrónica</button>
+          <button class="nav-item" data-category="computacion">💻 Computación</button>
+          <button class="nav-item" data-category="electrodomesticos">❄️ Electrodomésticos</button>
+          <button class="nav-item" data-category="ofertas">🔥 Ofertas</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu-overlay" id="mobileMenuOverlay" aria-hidden="true">
+    <div class="mobile-menu">
+      <div class="mobile-menu-header">
+        <h3>Categorías</h3>
+        <button class="close-btn" id="closeMobileMenu" aria-label="Cerrar menú">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <ul class="mobile-menu-list" id="mobileMenuList"></ul>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       MAIN CONTENT
+       ============================================================ -->
+  <main class="main-content">
+    
+    <!-- Hero Banner Carousel -->
+    <section class="hero-carousel" aria-label="Promociones destacadas">
+      <div class="carousel-container">
+        <div class="carousel-track" id="carouselTrack">
+          <!-- Slides will be inserted by JS -->
+        </div>
+        <button class="carousel-arrow prev" id="carouselPrev" aria-label="Banner anterior">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:20px;height:20px"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <button class="carousel-arrow next" id="carouselNext" aria-label="Banner siguiente">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:20px;height:20px"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+        <div class="carousel-indicators" id="carouselIndicators" aria-label="Indicadores de banner"></div>
+      </div>
+    </section>
+
+    <!-- Categories Grid -->
+    <section class="section categories-section" aria-labelledby="categoriesTitle">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="categoriesTitle" class="section-title">Categorías destacadas</h2>
+          <a href="#" class="section-link">Ver todas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg></a>
+        </header>
+        <div class="categories-grid" id="categoriesGrid" role="list"></div>
+      </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="section featured-section" aria-labelledby="featuredTitle">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="featuredTitle" class="section-title">Productos destacados</h2>
+          <div class="section-controls">
+            <select class="sort-select" id="sortSelect" aria-label="Ordenar por">
+              <option value="destacados">Destacados</option>
+              <option value="price-asc">Menor precio</option>
+              <option value="price-desc">Mayor precio</option>
+              <option value="rating">Mejor calificación</option>
+              <option value="discount">Mayor descuento</option>
+            </select>
+          </div>
+        </header>
+        <div class="products-grid" id="featuredGrid" role="list"></div>
+      </div>
+    </section>
+
+    <!-- Daily Deals Section -->
+    <section class="section deals-section" aria-labelledby="dealsTitle">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="dealsTitle" class="section-title">🔥 Ofertas del día</h2>
+          <div class="deal-timer" id="dealTimer" aria-live="polite">
+            <span>Termina en: </span>
+            <span class="timer" id="timerDisplay">00:00:00</span>
+          </div>
+        </header>
+        <div class="products-grid" id="dealsGrid" role="list"></div>
+      </div>
+    </section>
+
+    <!-- Best Sellers Section -->
+    <section class="section bestsellers-section" aria-labelledby="bestsellersTitle">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="bestsellersTitle" class="section-title">⭐ Los más vendidos</h2>
+          <a href="#" class="section-link">Ver más <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg></a>
+        </header>
+        <div class="products-grid" id="bestsellersGrid" role="list"></div>
+      </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section class="section tech-section" aria-labelledby="techTitle">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="techTitle" class="section-title">📱 Tecnología y Electrónica</h2>
+          <a href="#" class="section-link">Ver todo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg></a>
+        </header>
+        <div class="products-grid" id="techGrid" role="list"></div>
+      </div>
+    </section>
+
+    <!-- Grocery Section -->
+    <section class="section grocery-section" aria-labelledby="groceryTitle">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="groceryTitle" class="section-title">🛒 Supermercado</h2>
+          <a href="#" class="section-link">Ver todo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg></a>
+        </header>
+        <div class="products-grid" id="groceryGrid" role="list"></div>
+      </div>
+    </section>
+
+    <!-- Home & Kitchen Section -->
+    <section class="section home-section" aria-labelledby="homeTitle">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="homeTitle" class="section-title">🏠 Hogar y Cocina</h2>
+          <a href="#" class="section-link">Ver todo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg></a>
+        </header>
+        <div class="products-grid" id="homeGrid" role="list"></div>
+      </div>
+    </section>
+
+    <!-- Recommended Section -->
+    <section class="section recommended-section" aria-labelledby="recommendedTitle">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="recommendedTitle" class="section-title">✨ Recomendados para ti</h2>
+          <a href="#" class="section-link">Ver más <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg></a>
+        </header>
+        <div class="products-grid" id="recommendedGrid" role="list"></div>
+      </div>
+    </section>
+
+    <!-- Special Promotions Banners -->
+    <section class="section promos-section" aria-labelledby="promosTitle">
+      <div class="container">
+        <h2 id="promosTitle" class="section-title visually-hidden">Promociones especiales</h2>
+        <div class="promo-banners" id="promoBanners"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>NIXEO SHOP</h4>
+          <p>Tu tienda departamental de confianza. Calidad, variedad y los mejores precios en un solo lugar.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="#" aria-label="Twitter"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+            <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Atención al Cliente</h4>
+          <ul>
+            <li><a href="#">Centro de ayuda</a></li>
+            <li><a href="#">Rastrear pedido</a></li>
+            <li><a href="#">Devoluciones</a></li>
+            <li><a href="#">Preguntas frecuentes</a></li>
+            <li><a href="#">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Información</h4>
+          <ul>
+            <li><a href="#">Sobre nosotros</a></li>
+            <li><a href="#">Términos y condiciones</a></li>
+            <li><a href="#">Política de privacidad</a></li>
+            <li><a href="#">Aviso legal</a></li>
+            <li><a href="#">Trabaja con nosotros</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Métodos de Pago</h4>
+          <div class="payment-methods">
+            <span class="payment-icon">💳 Visa</span>
+            <span class="payment-icon">💳 Mastercard</span>
+            <span class="payment-icon">💳 Amex</span>
+            <span class="payment-icon">🏪 OXXO</span>
+            <span class="payment-icon">🏦 Transferencia</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 NIXEO SHOP. Todos los derechos reservados. Precios en MXN. Demo frontend sin backend funcional.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       SIDE CART PANEL
+       ============================================================ -->
+  <aside class="cart-panel" id="cartPanel" aria-label="Carrito de compras" role="dialog" aria-modal="true">
+    <div class="cart-panel-header">
+      <h3>🛒 Mi Carrito</h3>
+      <button class="close-btn" id="closeCart" aria-label="Cerrar carrito">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="cart-panel-body" id="cartPanelBody">
+      <div class="cart-empty" id="cartEmpty">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        <p>Tu carrito está vacío</p>
+        <span>Agrega productos para empezar tu compra</span>
+      </div>
+      <ul class="cart-items" id="cartItems" role="list"></ul>
+    </div>
+    <div class="cart-panel-footer" id="cartFooter" style="display: none;">
+      <div class="cart-summary">
+        <div class="summary-row"><span>Subtotal</span><span id="cartSubtotal">$0.00 MXN</span></div>
+        <div class="summary-row"><span>Envío</span><span id="cartShipping">Calculando...</span></div>
+        <div class="summary-row total"><span>Total</span><span id="cartTotal">$0.00 MXN</span></div>
+        <p class="shipping-note">Envío gratis en pedidos mayores a $499 MXN</p>
+      </div>
+      <div class="cart-actions">
+        <button class="btn btn-secondary" id="clearCartBtn">Vaciar carrito</button>
+        <button class="btn btn-primary" id="checkoutBtn">Continuar al pago</button>
+      </div>
+    </div>
+  </aside>
+  <div class="cart-overlay" id="cartOverlay" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       QUICK VIEW MODAL
+       ============================================================ -->
+  <div class="modal" id="quickViewModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-content">
+      <button class="modal-close" id="closeModal" aria-label="Cerrar vista rápida">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notifications -->
+  <div class="toast-container" id="toastContainer" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Scripts -->
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/filters.js"></script>
+</body>
+</html>

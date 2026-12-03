@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+<defs>
+<linearGradient id="bg10" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#f5f5f5"/>
+<stop offset="100%" stop-color="#e0e0e0"/>
+</linearGradient>
+</defs>
+<rect width="400" height="300" fill="url(#bg10)"/>
+<rect x="60" y="60" width="280" height="180" rx="8" fill="#fff" stroke="#ddd" stroke-width="2"/>
+<rect x="80" y="80" width="240" height="140" rx="6" fill="#fff"/>
+<rect x="90" y="90" width="60" height="120" rx="8" fill="#E31B23" opacity="0.9"/>
+<rect x="160" y="90" width="60" height="120" rx="8" fill="#E31B23" opacity="0.9"/>
+<rect x="230" y="90" width="60" height="120" rx="8" fill="#E31B23" opacity="0.9"/>
+<text x="200" y="285" text-anchor="middle" fill="#333" font-family="Arial" font-size="14" font-weight="bold">Coca-Cola Pack 12 Latas</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+<defs>
+<linearGradient id="bg12" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#e8f4f8"/>
+<stop offset="100%" stop-color="#d0e8f0"/>
+</linearGradient>
+</defs>
+<rect width="400" height="300" fill="url(#bg12)"/>
+<rect x="120" y="100" width="160" height="80" rx="10" fill="#000" stroke="#0071CE" stroke-width="2"/>
+<rect x="140" y="80" width="40" height="40" rx="5" fill="#333"/>
+<rect x="140" y="120" width="40" height="40" rx="5" fill="#333"/>
+<rect x="220" y="80" width="40" height="40" rx="5" fill="#333"/>
+<rect x="220" y="120" width="40" height="40" rx="5" fill="#333"/>
+<circle cx="160" cy="100" r="8" fill="#0071CE"/>
+<circle cx="240" cy="100" r="8" fill="#0071CE"/>
+<text x="200" y="285" text-anchor="middle" fill="#333" font-family="Arial" font-size="14" font-weight="bold">DJI Mavic Mini 3</text>
+</svg>
